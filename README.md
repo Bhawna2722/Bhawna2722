@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Bhawna Sharma
+#  Hi, I'm Bhawna Sharma
 
 🎓 Data Science Undergraduate at **IIT Madras**  
 📍 Punjab, India  
