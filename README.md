@@ -42,15 +42,6 @@ I enjoy building **data-driven solutions**—from backend systems to ML pipeline
 
 ---
 
-## 💼 Experience
-
-### **Business Development Executive (BDE)**  
-**ERC Max Ventures, Chandigarh** | Feb 2025 – May 2025  
-- Managed client interactions to gather business requirements and support data-driven solution proposals.  
-- Maintained CRM systems and conducted competitor analysis for a Canadian e-commerce initiative.  
-- Designed automated **WhatsApp workflows** and updated **WordPress webpages** to improve customer engagement.
-  
----
 
 ## 📈 Currently Exploring
 - Advanced Machine Learning techniques  
