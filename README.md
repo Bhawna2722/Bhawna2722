@@ -1,51 +1,97 @@
-#  Hi, I'm Bhawna Sharma
+<a href="https://bhawna-sharma.vercel.app"><img src="assets/banner.svg" alt="Bhawna Sharma. I train models that read brain scans, faces, leaves, X-rays and music." width="100%"></a>
 
-🎓 Data Science Undergraduate at **IIT Madras**  
-📍 Punjab, India  
-📧 bhawna.sharma.main@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/bhawnasharma27)
+<p align="center">
+  <a href="https://bhawna-sharma.vercel.app"><b>Portfolio with live demos</b></a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/spaces/Bhawnasharma27/Music-Genre-Classifier"><b>Try my music classifier</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/bhawnasharma27">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:bhawna.sharma.main@gmail.com">Email</a>
+</p>
 
----
+I study Data Science and Applications at **IIT Madras** (class of 2027). I'm a **computer vision research intern at Himachal Pradesh University**, where I study racial bias in face recognition.
 
-## 🚀 About Me
+| Top 100 | 6th of 866 | 99.27% | Selected |
+|:--:|:--:|:--:|:--:|
+| teams, Amazon ML Challenge | Kaggle Plant Leaf Super-Resolution | accuracy, brain tumour MRI, split by patient | Amazon ML Summer School 2026 |
 
-I’m a **Data Science undergraduate** with hands-on experience in **machine learning, data analysis, and full-stack application development**.  
-I enjoy building **data-driven solutions**—from backend systems to ML pipelines—and I’m currently seeking **AI/ML or Data Science internship opportunities** where I can learn, build, and deploy real-world solutions.
+## Projects
 
----
+Click a project to open it.
 
-## 🧰 Tech Stack
+<details open>
+<summary><b>Music genre classifier</b>: names the genre of a mashup it has never heard</summary>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+Each clip mixes drums, vocals, bass and other instruments from four different songs of one genre.
 
----
+| Model | Validation macro F1 |
+|---|---|
+| CNN from scratch | 0.33 |
+| ResNet-18, transfer learning | 0.60 |
+| **Audio Spectrogram Transformer** | **0.988** |
 
-### 🎨 Creative Skills
-- Content Creation
-- Social Media Handling
-- Video Editing
+The best model scored 0.905 on Kaggle's test clips.
 
----
+[Try it](https://huggingface.co/spaces/Bhawnasharma27/Music-Genre-Classifier) · [Code](https://github.com/Bhawna2722/Music-Genre-Classifier) · `PyTorch` `Transformers` `librosa` `Weights & Biases`
+</details>
 
+<details>
+<summary><b>Brain tumour classification</b>: 99.27% accuracy with a fair test</summary>
 
-## 📈 Currently Exploring
-- Advanced Machine Learning techniques  
-- Model deployment & ML web apps  
-- Data Analytics & visualization
+Splitting MRI slices at random can put the same patient in both training and test sets, which makes accuracy look better than it is. Our team at LNMIIT split 10,464 images by patient instead. The model fuses EfficientNet-B0 and Swin-Tiny with cross-attention, and reached a 0.979 macro F1.
 
----
+[Try the demo](https://bhawna-sharma.vercel.app/#brain) · `PyTorch` `Grad-CAM`
+</details>
+
+<details>
+<summary><b>Racial bias in face recognition</b>: research in progress</summary>
+
+The same system can be accurate for one racial group and make far more mistakes on another. I work on this with a research team at Himachal Pradesh University, with a focus on accuracy for Indian faces. Results will follow once the work is published.
+
+[Try the demo](https://bhawna-sharma.vercel.app/#bias) · `PyTorch` `OpenCV`
+</details>
+
+<details>
+<summary><b>Plant leaf super-resolution</b>: 6th of 866 on Kaggle</summary>
+
+A conditional GAN with 12 RRDB blocks turns a 32 × 32 leaf photo into a 128 × 128 one while keeping the diseased spots accurate. It beat the baseline by 8.3%.
+
+[Try the demo](https://bhawna-sharma.vercel.app/#plant) · `PyTorch` `GANs`
+</details>
+
+<details>
+<summary><b>Chest X-ray classification</b>: 20 conditions, including rare ones</summary>
+
+EfficientNet-B4 fine-tuned on 51,043 X-rays across 20 very uneven classes, with a separate threshold tuned for each class.
+
+[Try the demo](https://bhawna-sharma.vercel.app/#xray) · `PyTorch` `timm` `Albumentations`
+</details>
+
+<details>
+<summary><b>Cinema audience forecasting</b>: how many people each theatre will draw</summary>
+
+Joins 214,046 daily audience counts with 1.7 million bookings from two ticketing systems. Tuned XGBoost cut validation RMSLE from 0.663 (Lasso) to 0.615.
+
+[Code](https://github.com/Bhawna2722/Cinema-Audience-Forecasting-ML-Project) · [Try the demo](https://bhawna-sharma.vercel.app/#cinema) · `XGBoost` `scikit-learn` `Pandas`
+</details>
+
+<details>
+<summary><b>Placement portal</b>: campus hiring for students, companies and admins</summary>
+
+Three roles with their own dashboards, plus automatic deadline reminders, monthly reports and CSV exports.
+
+[Code](https://github.com/Bhawna2722/Placement-Portal-App) · [Try the demo](https://bhawna-sharma.vercel.app/#portal) · `Flask` `Vue.js` `Celery` `Redis`
+</details>
+
+## Experience
+
+| When | Role | Where |
+|---|---|---|
+| Nov 2026 to now | **Computer Vision Research Intern** | Himachal Pradesh University |
+| Oct to Dec 2026 | **Research and Development Intern** | Punjab Development Commission |
+| Jun to Jul 2026 | **Summer Research Intern** | LNMIIT, Jaipur |
+| Feb to May 2025 | **Python Developer Intern** | ERC Max Ventures |
+
+## Tools
+
+**Machine learning:** PyTorch, Hugging Face Transformers, OpenCV, scikit-learn, XGBoost, timm, librosa<br>
+**Data:** Python, SQL, Pandas, NumPy, Matplotlib<br>
+**Web:** Flask, Vue.js, Celery, Redis, SQLite, Streamlit
